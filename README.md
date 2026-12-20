@@ -9,7 +9,7 @@ I build practical AI systems, evaluate machine learning models, and turn complex
 | Project | Focus and recorded results |
 | --- | --- |
 | [Municipal Safety Analytics with a Tool-Calling AI Agent](https://github.com/osmankabdulla/municipal-safety-sql-agent) | Structured LLM extraction, read-only DuckDB tools and automated reporting; 90% incident-type accuracy on 200 labeled examples. |
-| [Campaign Analytics & Planning Agent](https://github.com/osmankabdulla/campaign-analytics-agent) | AI-assisted campaign measurement, constrained resource optimization, scenario forecasting and validation; 19 passing synthetic tests. |
+| [Campaign Analytics & Planning Agent](https://github.com/osmankabdulla/campaign-analytics-agent) | AI agent that analyzes campaign spend, conversion rates and deal outcomes, forecasts revenue across scenarios, recommends budget allocations within constraints, and validates its calculations; 19 passing synthetic tests. |
 | [Socioeconomic and Health-Behavior Drivers of Mental Health](https://github.com/osmankabdulla/brfss-mental-health-capstone) | Multi-semester graduate capstone on BRFSS 2024; for educational and portfolio use, not institutionally validated research. Tuned random forest recorded 0.840 test ROC-AUC and 0.514 PR-AUC in its weekly experiment. |
 | [HuffPost News Classification: CNNs vs. BERT-Tiny](https://github.com/osmankabdulla/huffpost-news-text-classification) | 40,000 sampled news articles, 41 labels, cleaned notebooks and technical report; selected CNN achieved 0.3636 test macro-F1. |
 | [Evaluating LLM Service-Intent Routing](https://github.com/osmankabdulla/llm-service-intent-routing) | Short vs. detailed prompts, adversarial classification errors and structured classification. |
