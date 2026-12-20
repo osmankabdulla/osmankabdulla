@@ -23,16 +23,28 @@ I build practical AI systems, evaluate machine learning models, and turn complex
 ## Machine Learning & Public Health
 
 - [Zillow exploratory analysis and data preparation](https://github.com/osmankabdulla/Zillow-Housing-Data-Analysis-Preparation) — companion to the valuation model.
+- [Ames Housing: Feature Selection and Gradient Boosting](https://github.com/osmankabdulla/ames-housing-ensemble-regression) — Regularization, parameter sweeps and randomized search; $14,343 recorded held-out MAE.
 - [Adult Income Classification and Imbalanced Evaluation](https://github.com/osmankabdulla/adult-income-classification) — Public case study: histogram gradient boosting and randomized/Optuna search; recorded test balanced accuracy 0.8442.
 
 ## Decision Science & Optimization
 
+- [Seasonal Price Forecasting and Inventory Timing](https://github.com/osmankabdulla/seasonal-demand-forecasting) — Rolling seasonal backtests and a simulated buy/store/resell strategy with uncertainty.
 - [Risk–Return Modeling and Efficient Frontiers](https://github.com/osmankabdulla/mean-variance-portfolio-optimization) — Historical return/covariance estimation, constrained optimization and stability resampling.
+- [Learning a Multi-Armed Bandit Policy](https://github.com/osmankabdulla/multi-armed-bandit-policy) — Epsilon-greedy policy for continuous rewards, exploration–exploitation and estimated regret.
+- [Contextual Bandits for Recipe Recommendations](https://github.com/osmankabdulla/linucb-recipe-recommender) — Tag features, linear preferences and online LinUCB exploration.
+- [Markov Decision Processes and Competing Rewards](https://github.com/osmankabdulla/mdp-policy-optimization) — Policy evaluation and optimization under discomfort-versus-duration rewards in a fictional environment.
+- [Quadcopter Controller Forensics and System Identification](https://github.com/osmankabdulla/quadcopter-control-system-identification) — Recovered linear feedback gains from logged states and fit revised dynamics by least squares.
+- [Tabular Q-Learning for Rover Navigation](https://github.com/osmankabdulla/rover-tabular-q-learning) — Random and epsilon-greedy exploration, TD updates and tabular policy extraction.
+
+## Responsible AI & Causality
+
+- [Responsible AI: Hallucination Risk in Legal Work](https://github.com/osmankabdulla/legal-ai-hallucination-risk) — Policy analysis on fabricated legal authorities, verification responsibilities and governance safeguards.
 
 ## Foundations & Analytics
 
 - [Exploratory Iris Analysis and Principal Components](https://github.com/osmankabdulla/dx601-Final-Project) — Correlation, numeric-target regression, PCA and outlier detection on Iris.
 - [Regularized Regression on Body Composition Data](https://github.com/osmankabdulla/dx602-Final-Project) — Exploratory analysis, linear/ridge/lasso comparisons, scaling and cross-validation.
+- [Vehicle Safety Complaints and Ratings Dashboard](https://github.com/osmankabdulla/vehicle-safety-powerbi) — Public case study of a Power BI dashboard comparing Ford model-year crash counts with safety ratings; embedded source data withheld.
 
 ## Technical toolkit
 
