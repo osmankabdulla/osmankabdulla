@@ -9,8 +9,8 @@ I build practical AI systems, evaluate machine learning models, and turn complex
 | Project | Focus and recorded results |
 | --- | --- |
 | [Municipal Safety Analytics with a Tool-Calling AI Agent](https://github.com/osmankabdulla/municipal-safety-sql-agent) | Structured LLM extraction, read-only DuckDB tools and automated reporting; 90% incident-type accuracy on 200 labeled examples. |
-| [Socioeconomic and Health-Behavior Drivers of Mental Health](https://github.com/osmankabdulla/brfss-mental-health-capstone) | Graduate capstone on BRFSS 2024; tuned random forest recorded 0.840 test ROC-AUC and 0.514 PR-AUC in its weekly experiment. |
-| [HuffPost News Classification: CNNs vs. BERT-Tiny](https://github.com/osmankabdulla/huffpost-news-text-classification) | Public case study: 40,000 sampled news articles, 41 labels; selected CNN achieved 0.3636 test macro-F1. |
+| [Socioeconomic and Health-Behavior Drivers of Mental Health](https://github.com/osmankabdulla/brfss-mental-health-capstone) | Multi-semester graduate capstone on BRFSS 2024; for educational and portfolio use, not institutionally validated research. Tuned random forest recorded 0.840 test ROC-AUC and 0.514 PR-AUC in its weekly experiment. |
+| [HuffPost News Classification: CNNs vs. BERT-Tiny](https://github.com/osmankabdulla/huffpost-news-text-classification) | 40,000 sampled news articles, 41 labels, cleaned notebooks and technical report; selected CNN achieved 0.3636 test macro-F1. |
 | [Evaluating LLM Service-Intent Routing](https://github.com/osmankabdulla/llm-service-intent-routing) | Short vs. detailed prompts, adversarial classification errors and structured classification. |
 | [Zillow Property Valuation and Model Evaluation](https://github.com/osmankabdulla/Housing-Price-Modeling-GTM-Market-Strategy) | Team project: 77,613 raw records, property feature engineering and assessment-value regression. |
 | [Causal Inference, Event Studies and Sensitivity Analysis](https://github.com/osmankabdulla/causal-inference-simulation-lab) | Matching, bootstrap, propensity weighting, event studies and difference-in-differences simulations. |
