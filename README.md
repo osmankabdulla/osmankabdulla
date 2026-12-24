@@ -1,6 +1,6 @@
 # Osman Abdulla
 
-Data scientist and AI / analytics engineer. Former Deloitte Global Technology enterprise architect and senior data analyst. M.S. Data Science, Boston University (3.89/4.00 GPA).
+Data scientist and AI / analytics engineer. Former Deloitte Global Technology enterprise architect and senior data analyst. M.S. Data Science, Boston University (3.91/4.00 GPA).
 
 I build practical AI systems, evaluate machine learning models, and turn complex data into useful decisions. My graduate projects span applied AI, predictive analytics, experimental design and responsible data science.
 
